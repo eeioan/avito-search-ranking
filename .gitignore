@@ -1,0 +1,12 @@
+# course data (not ours to redistribute)
+DS Bootcamp Classic ML + LLM 27w1/
+# generated features, predictions, models
+*.pq
+*.csv
+*.csv.gz
+work/v2/
+work/catboost_info/
+__pycache__/
+# run logs
+*.log
+work/*.txt

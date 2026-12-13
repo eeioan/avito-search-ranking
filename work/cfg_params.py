@@ -1,0 +1,9 @@
+CFGS=[dict(name='yr_perm30',loss='YetiRank:permutations=30'),
+      dict(name='yr_decay95',loss='YetiRank:decay=0.95'),
+      dict(name='yr_decay7',loss='YetiRank:decay=0.7'),
+      dict(name='yr_d6_lr08',depth=6,lr=0.08),
+      dict(name='yr_l2_3',l2=3),
+      dict(name='yr_border254',kw=dict(border_count=254)),
+      dict(name='yr_lr03_6k',lr=0.03,it=6000),
+      dict(name='qsm_beta',loss='QuerySoftMax:beta=2',it=1000,lr=0.03),
+      dict(name='yrpair',loss='YetiRankPairwise',it=2000),]

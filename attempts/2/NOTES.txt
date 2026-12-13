@@ -1,0 +1,1 @@
+Попытка 2: +47 признаков (pctr-инварианты, shift-invariant история, текст/BM25, цена), веса дней 3/4; бленд z-score YetiRank x3 + QuerySoftMax x2. val d4: 0.3078 (yeti+qsm), d3 ~0.304
